@@ -7,7 +7,7 @@ I build infrastructure and developer tools, with a focus on distributed systems,
 - 🚀 Work at Redpanda on the Agentic Data Plane
 - 🌱 I'm interested in distributed systems, OpenTelemetry, and infrastructure for AI applications
 - 👯 I'm looking to collaborate on open-source tools for platform engineering, observability, and developer experience
-- 💬 Ask me about Go, TypeScript, Terraform, AI platforms, or building SaaS products from scratch
+- 💬 Ask me about Rust, Go, TypeScript, Terraform, AI platforms, or building SaaS products from scratch
 - 📫 How to reach me: LinkedIn, X, or here on GitHub
 - ⚡ Fun fact: I've traveled to 49 out of 50 U.S. states. Just missing Hawaii!
 
