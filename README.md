@@ -13,9 +13,9 @@ I build infrastructure and developer tools, with a focus on distributed systems,
 
 Previously, I co-founded [to11](https://to11.ai/), where I helped build an AI observability platform with OpenTelemetry-native tracing, prompt management, and evals for LLM applications.
 
-Before that, I was a Principal Engineer at Terramate, where I worked on the Terramate CLI and Terramate Cloud to help teams manage and orchestrate infrastructure.
+Before that, I was a Principal Engineer at [Terramate](http://terramate.io/), where I worked on the Terramate CLI and Terramate Cloud to help teams manage and orchestrate infrastructure.
 
-At Cloud Posse, I was a Principal Engineer, contributed to open-source tooling, led platform initiatives, and helped launch Atmos Pro. As a founding engineer at Gruntwork, I helped build Terragrunt and Terratest. Earlier in my career, I was CTO at Twiage.
+At [Cloud Posse](https://cloudposse.com/), I was a Principal Engineer, contributed to open-source tooling, led platform initiatives, and helped launch Atmos Pro. As a founding engineer at [Gruntwork](https://www.gruntwork.io/), I helped build Terragrunt and Terratest. Earlier in my career, I was CTO at [Twiage](https://tigerconnect.com/resources/newsroom/tigerconnect-acquires-twiage).
 
 My experience as an engineer, founder, and CTO shapes how I work. I like getting into the implementation details, understanding what customers need, and helping teams decide what to build.
 
