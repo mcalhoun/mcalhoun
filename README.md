@@ -1,14 +1,12 @@
-### Hi there 👋
+I'm Matt. I'm a Principal Software Engineer at [Redpanda](https://github.com/redpanda-data) on the Agentic Data Plane (ADP) team.
 
-I'm Matt. I'm Principal Software Engineer at [Redpanda](https://github.com/redpanda-data) on the Agentic Data Plane (ADP) team.
-
-I build infrastructure and developer tools, with a focus on distributed systems, AI platforms, and cloud-native software. I enjoy working through hard systems problems and making the results useful to the people who depend on them.
+I build products for teams running AI agents in production, working across the stack from distributed backends to the interfaces people use. I like hard systems problems, and I care most about whether the result is useful to the people who depend on it.
 
 - 🚀 Work at Redpanda on the Agentic Data Plane
-- 🌱 I'm interested in distributed systems, OpenTelemetry, and infrastructure for AI applications
-- 👯 I'm looking to collaborate on open-source tools for platform engineering, observability, and developer experience
-- 💬 Ask me about Rust, Go, TypeScript, Terraform, AI platforms, or building SaaS products from scratch
-- 📫 How to reach me: LinkedIn, X, or here on GitHub
+- 🌱 I'm interested in AI agents, OpenTelemetry, and distributed systems
+- 👯 I'm looking to collaborate on open-source tools for AI agents, observability, and developer experience
+- 💬 Ask me about Rust, Go, TypeScript, AI platforms, or building SaaS products from scratch
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/mattcalhoun/), [X](http://x.com/mdcalhoun), or here on GitHub
 - ⚡ Fun fact: I've traveled to 49 out of 50 U.S. states. Just missing Hawaii!
 
 Previously, I co-founded [to11](https://to11.ai/), where I helped build an AI observability platform with OpenTelemetry-native tracing, prompt management, and evals for LLM applications.
